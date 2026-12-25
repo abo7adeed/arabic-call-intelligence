@@ -1,0 +1,11 @@
+{
+  "_comment": "Example manifest. Add one item per audio file with a reference transcript you trust. reference_intent / reference_sentiment are optional and only needed for classification metrics. The shipped sample is text-to-speech, so its numbers measure the pipeline, not real-call accuracy.",
+  "audio_dir": ".",
+  "items": [
+    {
+      "audio": "sample_call_egyptian.wav",
+      "reference_transcript": "السلام عليكم، معاك خدمة عملاء، أهلا بيك. أسمعك. أهلا، أنا بتكلم بخصوص الفاتورة بتاعة الشهر ده، المبلغ أكبر من اللي أنا متعودة عليه. معلش يا فندم، هسألك عن رقم الخط وأتأكد من الفاتورة. ممكن رقم الموبايل؟ الرقم هو 01012345678، وأنا اتخصم مني مرتين على نفس الباقة. آسف على ده يا فندم. أنا شايف الخصم المكرر على السيستم، وهعمل طلب استرداد خلال 48 ساعة. أنا استنيت أسبوع ومحدش رد عليا، ومش عايزة أدفع تاني. حقك عليا، وهتابع الطلب بنفسي وأبعتلك رسالة لما يتم. طيب، ولو ما حصلش خلال 48 ساعة هشتكي. متفهم تماما، وهبعتلك رقم التذكرة النهاردة. شكرا، أهو ده اللي كنت عايزاه. شكرا لاتصالك، أي خدمة تانية تحت أمرك. مع السلامة.",
+      "notes": "synthetic TTS call (Edge voices), 11 turns, two speakers"
+    }
+  ]
+}

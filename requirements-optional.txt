@@ -1,0 +1,6 @@
+# Everything here is optional and heavy. Install only what you need.
+# Speaker diarization (needs a Hugging Face token and accepting the model terms):
+#   pip install -r requirements-optional.txt
+pyannote.audio>=3.1        # pulls torch; use a CUDA build of torch for GPU
+# Sample call generation (needs internet):
+edge-tts>=6.1

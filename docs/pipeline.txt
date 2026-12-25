@@ -1,0 +1,4 @@
+audio -> validate -> decode 16 kHz mono -> VAD -> ASR (timestamps)
+                                            \-> diarization (optional) -> alignment
+      -> Arabic NLP (sentiment/intent/topics/complaint/quality) -> facts + interpretations
+      -> FastAPI -> Streamlit dashboard

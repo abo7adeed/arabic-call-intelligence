@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      ACI_ASR_MODEL: ${ACI_ASR_MODEL:-small}
+      ACI_DIARIZATION_ENABLED: ${ACI_DIARIZATION_ENABLED:-false}
+      ACI_HF_TOKEN: ${ACI_HF_TOKEN:-}
+    volumes:
+      - ./data:/data
+      - ./models:/models
+
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "dashboard/streamlit_app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    environment:
+      ACI_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

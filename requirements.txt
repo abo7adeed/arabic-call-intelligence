@@ -1,0 +1,18 @@
+# CPU-only core. Python 3.10 or 3.11.
+fastapi>=0.110,<1.0
+uvicorn>=0.27,<1.0
+python-multipart>=0.0.9
+pydantic>=2.6,<3.0
+pydantic-settings>=2.2,<3.0
+numpy>=1.26,<3.0
+soundfile>=0.12
+httpx>=0.27
+faster-whisper>=1.0,<2.0
+
+# dashboard
+streamlit>=1.35
+
+# tests
+pytest>=8.0
+
+# optional: sample generation and diarization are separate, see requirements-optional.txt
