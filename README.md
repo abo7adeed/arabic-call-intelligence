@@ -146,7 +146,7 @@ app/
   api/          FastAPI routes
 eval/           WER/CER, classification metrics, evaluation CLI
 dashboard/      Streamlit app
-tests/          65 tests, no model downloads
+tests/          71 tests, no model downloads
 docs/           architecture, Windows setup, sample requests, limitations
 samples/        synthetic Egyptian Arabic call in 4 formats + eval manifest
 ```
